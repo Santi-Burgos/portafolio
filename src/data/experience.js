@@ -1,14 +1,43 @@
 import { SiExpress, SiNestjs, SiPostgresql, SiSupabase } from 'react-icons/si';
 import companyImg from './../assets/images/Sin título.jpeg'
 import defaultCompanyImg from './../assets/images/company.webp'
-import { FaReact, FaNodeJs, FaCouch } from 'react-icons/fa';
+import { FaReact, FaNodeJs, FaCouch, FaJava } from 'react-icons/fa';
+import { DiSqllite } from 'react-icons/di';
 
 export const experiences = [
+
+  {
+    company: "Desarrollo Independiente",
+    role: "Fullstack | Freelance",
+    img: defaultCompanyImg,
+    period: "Junio 2026 - Actualidad",
+    intro: "Desarrollo de soluciones de software para clientes, participando en el análisis de requerimientos, diseño e implementación de mejoras y desarrollo de aplicaciones.",
+    achievements: [
+      {
+        title: "Desarrollo de software desktop",
+        description: "Desarrollé en conjunto con otro programador una aplicación de gestión de presupuestos y stock, participando en el modelado de datos, arquitectura por capas, lógica de negocio e interfaces con JavaFX"
+      },
+      {
+        title: "Mantenimiento y evolución de sistemas SaaS",
+        description: "Analicé requerimientos junto al cliente y corregí funcionalidades, resolviendo problemas de comunicación, persistencia y permisos."
+      },
+      {
+        title: "Análisis funcional y mejoras de UX/UI",
+        description: "Implementé ajustes en flujos de trabajo, incorporación de vistas faltantes y mejoras de interfaz para facilitar la navegación y el acceso a las funcionalidades del sistema."
+      }
+    ],
+    stack: [
+      { icon: FaReact, name: "React" },
+      { icon: FaNodeJs, name: "Node.js" },
+      { icon: FaJava, name: "Java" },
+      { icon: DiSqllite, name: "SQLite" }
+    ]
+},
   {
     company: "Aythen",
     role: "Fullstack | Freelance",
     img: defaultCompanyImg,
-    period: "Enero 2026 - Actualidad",
+    period: "Enero 2026 - Junio 2026",
     intro: "Desarrollo Fullstack centrado en la resolución de problemas críticos en entornos SaaS y mejora continua de la arquitectura",
     achievements: [
       {
