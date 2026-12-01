@@ -1,6 +1,7 @@
 import { SiExpress, SiNestjs, SiPostgresql, SiSupabase } from 'react-icons/si';
 import companyImg from './../assets/images/Sin título.jpeg'
 import defaultCompanyImg from './../assets/images/company.webp'
+import aythenImg from "./../assets/images/aythen.webp";
 import { FaReact, FaNodeJs, FaCouch, FaJava } from 'react-icons/fa';
 import { DiSqllite } from 'react-icons/di';
 
@@ -36,7 +37,7 @@ export const experiences = [
   {
     company: "Aythen",
     role: "Fullstack | Freelance",
-    img: defaultCompanyImg,
+    img: aythenImg,
     period: "Enero 2026 - Junio 2026",
     intro: "Desarrollo Fullstack centrado en la resolución de problemas críticos en entornos SaaS y mejora continua de la arquitectura",
     achievements: [
