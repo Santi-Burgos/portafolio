@@ -1,5 +1,4 @@
 import { DiSqllite } from 'react-icons/di';
-import apiEcommerce from '../assets/images/apiecommerce.webp';
 import projectChat from '../assets/images/chatgrupalnew.webp';
 import javaProject from '../assets/images/javaproject.webp';
 import abgraphic from '../assets/images/abgraphic.webp';
@@ -7,7 +6,7 @@ import materialesV from '../assets/images/MaterialesV.webp';
 import impresorasV from '../assets/images/ImpresorasV.webp';
 import historialV from '../assets/images/HistorialV.webp';
 import { FaReact, FaNodeJs, FaJava } from "react-icons/fa";
-import { SiExpress, SiMysql, SiPostgresql } from "react-icons/si";
+import { SiExpress, SiPostgresql } from "react-icons/si";
 
 export const projectsData = [
   {
